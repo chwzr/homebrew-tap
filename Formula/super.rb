@@ -1,25 +1,25 @@
 class Super < Formula
   desc "super: a fast, minimal terminal coding agent"
   homepage "https://github.com/chwzr/super"
-  version "0.0.41"
+  version "0.0.42"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/chwzr/super/releases/download/v0.0.41/super-aarch64-apple-darwin.tar.gz"
-      sha256 "47d8304ed6907c33b3cdd061cfa3df7aa941202fbd6d9422d101a50e95813f0f"
+      url "https://github.com/chwzr/super/releases/download/v0.0.42/super-aarch64-apple-darwin.tar.gz"
+      sha256 "df58bb015573f0318f43a77ec072922968feee463b0ccd77f4331f8602161520"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chwzr/super/releases/download/v0.0.41/super-x86_64-apple-darwin.tar.gz"
-      sha256 "bd715de65ca02b05248f155a58b1a17f34ea540f0c6c65e97995a60b444e485d"
+      url "https://github.com/chwzr/super/releases/download/v0.0.42/super-x86_64-apple-darwin.tar.gz"
+      sha256 "254bb3a415244b822f27a29a5668b09dcfdb4a86fd5ad5c4b1d69f7be986e942"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/chwzr/super/releases/download/v0.0.41/super-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c7fab290d1d21ce0a2a9b9164afa0896b7cef943fd2822eac3cd1adddc5bdb8a"
+      url "https://github.com/chwzr/super/releases/download/v0.0.42/super-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d11d94dd8cccba1e0220d69db03f23f7afeecff2ec99f543e4c19d370f8fe7ae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chwzr/super/releases/download/v0.0.41/super-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d7340017865ba928c6a9c8977042db5fde39379b4908b8faaeb7a68aa93b00c8"
+      url "https://github.com/chwzr/super/releases/download/v0.0.42/super-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "393b9b5241174335290a9ebd0865c40ffdc8f919741628c64c817b495d894ec5"
     end
   end
   license "MIT"
